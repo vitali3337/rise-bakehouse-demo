@@ -211,8 +211,15 @@ document.getElementById('enquiry').addEventListener('submit',function(e){
  const occasion=document.getElementById('occasion').value;
  const date=document.getElementById('date').value.trim();
  const message=document.getElementById('message').value.trim();
- const body=`Hello RISE Bakehouse! I'd like to enquire about a private workshop.%0A%0AName: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0AGuests: ${encodeURIComponent(guests)}%0A occasion: ${encodeURIComponent(occasion)}%0APreferred date: ${encodeURIComponent(date)}%0ADetails: ${encodeURIComponent(message)}`;
- window.open('https://wa.me/971585747324?text='+body,'_blank');
+ const body=`Hello RISE Bakehouse! I'd like to enquire about a private workshop.
+
+Name: ${name}
+Email: ${email}
+Guests: ${guests}
+Occasion: ${occasion}
+Preferred date: ${date}
+Details: ${message}`;
+ window.open('https://wa.me/971585747324?text='+encodeURIComponent(body),'_blank');
 });
 </script>
 </body>
